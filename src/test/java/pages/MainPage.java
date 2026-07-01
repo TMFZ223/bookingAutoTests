@@ -37,7 +37,7 @@ public class MainPage extends BasePage {
             searchInput.clear();
         }
         clickCloseMenueAccount();
-closeCookie();
+        closeCookie();
     }
 
     @Step("нажать на кнопку Найти")

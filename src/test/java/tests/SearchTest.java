@@ -28,6 +28,6 @@ public class SearchTest extends BaseTest {
         mainPage.clickSearchButton();
         mainPage.verifyResort(randomCity);
         searchResultsPage.applyRatingFilter(stars);
-        searchResultsPage.CheckRating(expectedRatingText);
+        searchResultsPage.checkRaiting(expectedRatingText);
     }
 }

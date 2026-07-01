@@ -8,7 +8,7 @@ import static com.codeborne.selenide.Selenide.$;
 abstract class BasePage {
     public static final String BASE_URL = "https://www.booking.com/";
     public static String ARIA_LABEL_PATTERN = "[aria-label='%s']";
-    private final SelenideElement closeMenueAccountElement = $("[aria-label='Скрыть меню входа в аккаунт.']");
+    private final SelenideElement closeMenueAccountElement = $(ARIA_LABEL_PATTERN.formatted("Скрыть меню входа в аккаунт."));
 
     void clickCloseMenueAccount() {
         if (closeMenueAccountElement.exists()) {
